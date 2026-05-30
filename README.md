@@ -76,8 +76,6 @@ evm-go-prototype/
 
 ## Trie / State Root Layer
 
-The updated prototype now includes a small `trie` package. It is not a full Ethereum Merkle Patricia Trie, but it models the key interview concept:
-
 ```text
 World State
   address -> encoded account
